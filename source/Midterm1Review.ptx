@@ -1,0 +1,407 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<section xml:id="Midterm1Review" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <title>Midterm #1 Review</title>
+
+    <introduction>
+        <p>
+            The midterm exam #1 will cover <alert>Chapter 10</alert>, <alert>Section 11.1</alert>, and <alert>Section 11.2</alert>, which are the materials covered in the first three weeks of class. 
+        </p>
+
+        <p>
+            On this page, you will find review problems for the midterm exam #1. 
+            The final answers are included for each problem.
+            Make sure you spend some time working through these problems and understanding how things work! 
+        </p>
+
+        <p>
+            A copy of the Midterm Exam #1 Richard gave in his last MTH 95 class is provided at the end of this page (including the solution!). 
+            Feel free to take a practice round if you need to! 
+        </p>
+
+        <p>
+            <alert>A quick reminder:</alert> Since we only meet once a week, we won't have time in class dedicated for review. 
+            Make sure you utilize all the resources to prepare for the exam and ask questions about anything that is not clear to you at any time! 
+        </p>
+
+        
+    </introduction>
+
+    <worksheet xml:id="ws-Midterm1Review">
+        <title>Some Review Questions for Midterm Exam #1</title>
+        
+        <exercisegroup>
+            <introduction>
+                <p>
+                    Factor the following polynomials <em>completely</em> using an appropriate method. 
+                    If not factorable, indicate that the polynomial is prime. 
+                </p>
+                <p>
+                    <alert>Note: </alert> Remember this is THE big idea in Chapter 10! 
+                    And we will be factoring a lot for the rest of the term too! 
+                </p>
+            </introduction>
+
+            <exercise>
+                <p><m>8xy + 8y</m></p>
+                
+                <answer>
+                    <p>
+                        <m>8y(x + 1)</m>
+                    </p>
+                </answer>
+            </exercise>
+
+            <exercise>
+                <p><m>y^2 + 3y - 4</m></p>
+
+                <answer>
+                    <p>
+                        <m>(y - 4)(y + 1)</m>
+                    </p>
+                </answer>
+            </exercise>
+
+            <exercise>
+                <p><m>5x^2 + 2x - 7</m></p>
+
+                <answer>
+                    <p>
+                        <m>(5x + 7)(x + 1)</m>
+                    </p>
+                </answer>
+            </exercise>
+
+            <exercise>
+                <p><m>2y^2 + 3y - 9</m></p>
+
+                <answer>
+                    <p>
+                        <m>(2y - 3)(y + 3)</m>
+                    </p>
+                </answer>
+            </exercise>
+
+            <exercise>
+                <p><m>6x^2 + 20x + 14</m></p>
+                <answer>
+                    <p>
+                        <m>2(x + 1)(3x + 7)</m>
+                    </p>
+                </answer>
+            </exercise>
+
+            <exercise>
+                <p><m>30y^4 - 12y^3 + 42y^2</m></p>
+
+                <answer>
+                    <p>
+                        <m>6y^2\lp 5y^2 - 2y + 7\rp</m>
+                    </p>
+                </answer>
+            </exercise>
+
+            <exercise>
+                <p><m>x^2 - 144</m></p>
+
+                <answer>
+                    <p>
+                        <m>(x - 12)(x + 12)</m>
+                    </p>
+                </answer>
+            </exercise>
+
+            <exercise>
+                <p><m>81y^4 - 16</m></p>
+
+                <answer>
+                    <p>
+                        <m>\lp 9y^2 + 4\rp (3y + 2) (3y - 2)</m>
+                    </p>
+                </answer>
+            </exercise>
+
+            <exercise>
+                <p><m>3x^3 - 147x</m></p>
+
+                <answer>
+                    <p>
+                        <m>3x(x - 7)(x + 7)</m>
+                    </p>
+                </answer>
+            </exercise>
+
+            <exercise>
+                <p><m>5x^2 - 5xy + 7xy - 7y^2</m></p>
+                
+                <answer>
+                    <p>
+                        <m>(5x + 7y)(x - y)</m>
+                    </p>
+                </answer>
+            </exercise>
+        </exercisegroup>
+
+        <exercisegroup>
+            <introduction>
+                <p>
+                    Solve the following equations. 
+                    When in doubt, check your solution(s)!
+                </p>
+            </introduction>
+
+            <exercise>
+                <p>
+                    <m>(x - 5)(x + 2) = 0</m>
+                </p>
+
+                <answer>
+                    <p>
+                        <m>\set{-2, 5}</m>
+                    </p>
+                </answer>
+            </exercise>
+
+            <exercise>
+                <p>
+                    <m>(x - 2)(x + 2) = -6</m>
+                </p>
+
+                <answer>
+                    <p>
+                        No Solution
+                    </p>
+                </answer>
+            </exercise>
+
+            <exercise>
+                <p>
+                    <m>3x^2 + 27x = -24</m>
+                </p>
+
+                <answer>
+                    <p>
+                        <m>\set{-8, -1}</m>
+                    </p>
+                </answer>
+            </exercise>
+
+            <exercise>
+                <p>
+                    <m>x^3 = 13x^2 + 30x</m>
+                </p>
+
+                <answer>
+                    <p>
+                        <m>\set{0, 3, 10}</m>
+                    </p>
+                </answer>
+            </exercise>
+
+            <exercise>
+                <p>
+                    <m>x(x - 4) = -(2x + 1)</m>
+                </p>
+
+                <answer>
+                    <p>
+                        <m>\set{1}</m>
+                    </p>
+                </answer>
+            </exercise>
+
+            <exercise>
+                <p>
+                    <m>7x^2 = -49x</m>
+                </p>
+
+                <answer>
+                    <p>
+                        <m>\set{-7, 0}</m>
+                    </p>
+                </answer>
+            </exercise>
+
+        </exercisegroup>
+
+        <exercise>
+            <p>
+                A rectangle's base is 9 cm <em>longer</em> than its height. 
+                The rectangle's area is 136 cm<m>^2</m>. 
+                Find this rectangle's dimensions. 
+                That is, what is the height and the base of this rectangle. 
+            </p>
+
+            <answer>
+                <p>
+                    The height is 8 cm and the base is 17 cm. 
+                </p>
+            </answer>
+        </exercise>
+
+        <exercise>
+            <p>
+                Jason jumped off a cliff into the ocean in Acapulco while vacationing with some friends. 
+                His height as a function of time could be modeled by the function
+                <md>
+                    h(t) = -16t^2 + 16t + 480
+                </md>
+                where <m>t</m> represents the time (in seconds) and <m>h(t)</m> represents the height (in feet). 
+                <ol marker="(a)">
+                    <li>
+                        <p>
+                            How high is the cliff (in other words, at what height is Jason before he jumped)? 
+                        </p>
+                    </li>
+                    <li>
+                        <p>
+                            At what height is Jason 3 seconds after he jumped?
+                        </p>
+                    </li>
+                    <li>
+                        <p>
+                            How long did it take him to reach 484 feet? 
+                        </p>
+                    </li>
+                    <li>
+                        <p>
+                            How long did it take Jason to hit the water after he jumped? 
+                        </p>
+                    </li>
+                </ol>
+            </p>
+
+            <answer>
+                <p>
+                    <ol marker="(a)">
+                        <li>
+                            <p>
+                                480 feet
+                            </p>
+                        </li>
+                        <li>
+                            <p>
+                                384 feet
+                            </p>
+                        </li>
+                        <li>
+                            <p>
+                                0.5 seconds
+                            </p>
+                        </li>
+                        <li>
+                            <p>
+                                6 seconds
+                            </p>
+                        </li>
+                    </ol>
+                </p>
+            </answer>
+        </exercise>
+
+        <exercise>
+            <p>
+                Let <m>f</m> be the function defined by <m>f(x) = x^2 - 3x</m>. 
+                <ol marker="(a)">
+                    <li>
+                        <p>
+                            Evaluate <m>f(5)</m>. 
+                            Show your work. 
+                        </p>
+                    </li>
+                    <li>
+                        <p>
+                            Solve <m>f(x) = 4</m>. 
+                            Show your work. 
+                        </p>
+                    </li>
+                </ol>
+            </p>
+
+            <answer>
+                <p>
+                    <ol marker="(a)">
+                        <li>
+                            <p>
+                                <m>f(5) = 10</m>
+                            </p>
+                        </li>
+                        <li>
+                            <p>
+                                <m>x = -1</m> or <m>x = 4</m>
+                            </p>
+                        </li>
+                    </ol>
+                </p>
+            </answer>
+        </exercise>
+
+        <exercisegroup>
+            <introduction>
+                <p>
+                    Find the <term>domain</term> of the following functions. 
+                </p>
+            </introduction>
+
+            <exercise>
+                <p>
+                    <m>f(x) = |6x + 3|</m>
+                </p>
+
+                <answer>
+                    <p>
+                        The domain of <m>f</m> is <m>(-\infty, \infty)</m>. 
+                    </p>
+                </answer>
+            </exercise>
+
+            <exercise>
+                <p>
+                    <m>g(x) = \dfrac{1 - 4x}{x^2 - 49}</m>
+                </p>
+
+                <answer>
+                    <p>
+                        The domain of <m>g</m> is <m>(-\infty, -7)\cup (-7,7)\cup (7,\infty)</m>. 
+                    </p>
+                </answer>
+            </exercise>
+
+            <exercise>
+                <p>
+                    <m>h(x) = \sqrt{9 + 13x}</m>
+                </p>
+
+                <answer>
+                    <p>
+                        The domain of <m>h</m> is <m>\left[-\dfrac{9}{13}, \infty\right)</m>. 
+                    </p>
+                </answer>
+            </exercise>
+
+            <exercise>
+                <p>
+                    <m>j(x) = \dfrac{\sqrt{2 + x}}{8 - x}</m>
+                </p>
+
+                <answer>
+                    <p>
+                        The domain of <m>j</m> is <m>[-2,8)\cup (8,\infty)</m>. 
+                    </p>
+                </answer>
+            </exercise>
+        </exercisegroup>
+
+    </worksheet>
+
+    <p>
+        For your practice (and also to give you an idea of what the exam will be like), you can find the midterm exam #1 Richard gave to his MTH 95 last term. 
+        Feel free to use it as a practice run! 
+    </p>
+
+    <figure>
+      <caption>Richard's MTH 95 Midterm Exam #1 in Fall 2026 [<url href="https://drive.google.com/file/d/1REXQ7OLNmYo_v-J_HBj_p7ALd-YXHa8b/view?usp=sharing">Click me</url> to see the solution!]</caption>
+      <interactive iframe="MTH95_Fall26_Midterm1.pdf" width="100%" aspect="8.5:11" />
+    </figure>
+
+</section>
