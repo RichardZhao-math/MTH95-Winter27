@@ -317,5 +317,7 @@
 
   <!-- include sections -->
   <xi:include href="./Midterm1Review.ptx" />
+  <xi:include href="./Midterm2Review.ptx" />
+  <xi:include href="./FinalReview.ptx" />
 
 </chapter>

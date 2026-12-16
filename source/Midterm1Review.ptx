@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <section xml:id="Midterm1Review" xmlns:xi="http://www.w3.org/2001/XInclude">
-    <title>Midterm #1 Review</title>
+    <title>Midterm Exam #1 Review</title>
 
     <introduction>
         <p>
@@ -335,6 +335,16 @@
                 </p>
             </answer>
         </exercise>
+
+        <exercisegroup>
+            <introduction>
+                <p>
+                    Find the <term>domain</term> and the <term>range</term> of the graphs below. 
+                </p>
+            </introduction>
+
+            
+        </exercisegroup>
 
         <exercisegroup>
             <introduction>

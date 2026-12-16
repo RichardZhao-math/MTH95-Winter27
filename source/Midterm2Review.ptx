@@ -1,0 +1,624 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<section xml:id="Midterm2Review" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <title>Midterm Exam #2 Review</title>
+
+    <introduction>
+        <p>
+            The midterm exam #2 will cover <alert>Section 11.3</alert>, <alert>Section 11.4</alert>, <alert>Section 11.5</alert>, and <alert>Chapter 12</alert>, which are the materials covered in Week 4 <mdash/> Week 7 of class. 
+        </p>
+
+        <p>
+            On this page, you will find review problems for the midterm exam #2. 
+            The final answers are included for each problem.
+            Make sure you spend some time working through these problems and understanding how things work! 
+        </p>
+
+        <p>
+            A copy of the Midterm Exam #2 Richard gave in his last MTH 95 class is provided at the end of this page (including the solution!). 
+            Feel free to take a practice round if you need to! 
+        </p>
+
+        <p>
+            <alert>A quick reminder:</alert> Since we only meet once a week, we won't have time in class dedicated for review. 
+            Make sure you utilize all the resources to prepare for the exam and ask questions about anything that is not clear to you at any time! 
+        </p>
+
+        
+    </introduction>
+
+    <worksheet xml:id="ws-Midterm2Review">
+        <title>Some Review Questions for Midterm Exam #2</title>
+
+        <exercisegroup>
+            <introduction>
+                <p>
+                    Find the <term>domain</term> of the following functions. 
+                </p>
+            </introduction>
+
+            <exercise>
+                <p>
+                    <m>f(x) = \dfrac{2}{x^2 - 3x}</m>
+                </p>
+
+                <answer>
+                    <p>
+                        The domain of <m>f</m> is <m>(-\infty, 0)\cup (0,3)\cup (3,\infty)</m>. 
+                    </p>
+                </answer>
+            </exercise>
+
+            <exercise>
+                <p>
+                    <m>g(x) = x + \dfrac{3}{5 - x}</m>
+                </p>
+
+                <answer>
+                    <p>
+                        The domain of <m>g</m> is <m>(-\infty, 5)\cup (5,\infty)</m>. 
+                    </p>
+                </answer>
+            </exercise>
+
+            <exercise>
+                <p>
+                    <m>h(x) = x^2 - 7x + 12</m>
+                </p>
+
+                <answer>
+                    <p>
+                        The domain of <m>h</m> is <m>(-\infty,\infty)</m>. 
+                    </p>
+                </answer>
+            </exercise>
+
+            <exercise>
+                <p>
+                    <m>j(x) = \dfrac{x}{x^2 + x}</m>
+                </p>
+
+                <answer>
+                    <p>
+                        The domain of <m>j</m> is <m>(-\infty, -1)\cup (-1,0)\cup (0,\infty)</m>
+                    </p>
+                </answer>
+            </exercise>
+
+            <exercise>
+                <p>
+                    <m>k(x) = \frac{x - 3}{x - 3}</m>
+                </p>
+
+                <answer>
+                    <p>
+                        The domain of <m>k</m> is <m>(-\infty, 3)\cup (3,\infty)</m>
+                    </p>
+                </answer>
+            </exercise>
+
+            <exercise>
+                <p>
+                    <m>l(x) = \dfrac{1}{x + 7} + \dfrac{3}{x - 9}</m>
+                </p>
+
+                <answer>
+                    <p>
+                        The domain of <m>l</m> is <m>(-\infty, -7)\cup (-7,9)\cup (9,\infty)</m>
+                    </p>
+                </answer>
+            </exercise>
+        </exercisegroup>
+
+        <exercisegroup>
+            <introduction>
+                <p>
+                    Let <m>g</m> be a function given by <m>g(x) = 7x + \sqrt{2 - 5x}</m>. 
+                    Find and simplify the following: 
+                </p>
+            </introduction>
+
+            <exercise>
+                <p>
+                    <m>g(x) - 6</m>
+                </p>
+
+                <answer>
+                    <p>
+                        <m>g(x) - 6 = 7x + \sqrt{2 - 5x} - 6</m>
+                    </p>
+                </answer>
+            </exercise>
+
+            <exercise>
+                <p>
+                    <m>g(x -6)</m>
+                </p>
+
+                <answer>
+                    <p>
+                        <m>g(x - 6) = 7x - 42 + \sqrt{32 - 5x}</m>
+                    </p>
+                </answer>
+            </exercise>
+
+            <exercise>
+                <p>
+                    <m>6g(x)</m>
+                </p>
+
+                <answer>
+                    <p>
+                        <m>6g(x) = 42x + 6\sqrt{2 - 5x}</m>
+                    </p>
+                </answer>
+            </exercise>
+
+            <exercise>
+                <p>
+                    <m>g(6x)</m>
+                </p>
+
+                <answer>
+                    <p>
+                        <m>g(6x) = 42x + \sqrt{2 - 30x}</m>
+                    </p>
+                </answer>
+            </exercise>
+        </exercisegroup>
+
+        <exercisegroup>
+            <introduction>
+                <p>
+                    Determine if the following set of ordered pairs represents a function. 
+                    What are their domain and range? 
+                </p>
+            </introduction>
+
+            <exercise>
+                <p>
+                    <m>\set{(9,9),(6,2),(8,6),(9,10)}</m>
+                </p>
+
+                <answer>
+                    <p>
+                        Not a function; 
+                    </p>
+                    <p>
+                        The domain is <m>\set{6,8,9}</m> and the range is <m>\set{2,6,9,10}</m>.
+                    </p>
+                </answer>
+            </exercise>
+
+            <exercise>
+                <p>
+                    <m>\set{(-8,0),(0,5),(1,7),(4,9),(0,8)}</m>
+                </p>
+
+                <answer>
+                    <p>
+                        Not a function;
+                    </p>
+                    <p>
+                        The domain is <m>\set{-8,0,1,4}</m> and the range is <m>\set{0,5,7,8,9}</m>.
+                    </p>
+                </answer>
+            </exercise>
+
+            <exercise>
+                <p>
+                    <m>\set{\lp -3,3\rp, \lp 3,3\rp, \lp 6,\dfrac{2}{7}\rp, \lp \dfrac{2}{7},6\rp}</m>
+                </p>
+
+                <answer>
+                    <p>
+                        A function; 
+                    </p>
+                    <p>
+                        The domain is <m>\set{-3,3,6,\dfrac{2}{7}}</m> and the range is <m>\set{3,\dfrac{2}{7}, 6}</m>.
+                    </p>
+                </answer>
+            </exercise>
+
+            <exercise>
+                <p>
+                    <m>\set{\lp -1,\dfrac{32}{48}\rp, (-7,6), (7,-6), \lp -1,\dfrac{8}{12}\rp}</m>
+                </p>
+
+                <answer>
+                    <p>
+                        A function;
+                    </p>
+                    <p>
+                        The domain is <m>\set{-7,-1,7}</m> and the range is <m>\set{-6,6,\dfrac{2}{3}}</m>.
+                    </p>
+                </answer>
+            </exercise>
+        </exercisegroup>
+
+        <exercisegroup>
+            <introduction>
+                <p>
+                    Simplify each rational expression and find its domain. 
+                </p>
+            </introduction>
+
+            <exercise>
+                <p>
+                    <m>\dfrac{-2r}{r^2 + 3r}</m>
+                </p>
+
+                <answer>
+                    <p>
+                        <m>\dfrac{-2}{r + 3}</m> 
+                    </p>
+                    <p>
+                        The domain is <m>(-\infty,-3)\cup(-3,0)\cup(0,\infty)</m>.
+                    </p>
+                </answer>
+            </exercise>
+
+            <exercise>
+                <p>
+                    <m>\dfrac{(x+6)(x-2)}{2-x}</m>
+                </p>
+
+                <answer>
+                    <p>
+                        <m>-x - 6</m>
+                    </p>
+                    <p>
+                        The domain is <m>(-\infty,2)\cup(2,\infty)</m>.
+                    </p>
+                </answer>
+            </exercise>
+
+            <exercise>
+                <p>
+                    <m>\dfrac{x^2 + 5x}{25-x^2}</m>
+                </p>
+
+                <answer>
+                    <p>
+                        <m>-\dfrac{x}{x - 5}</m>
+                    </p>
+                    <p>
+                        The domain is <m>(-\infty,-5)\cup(-5,5)\cup(5,\infty)</m>.
+                    </p>
+                </answer>
+            </exercise>
+
+            <exercise>
+                <p>
+                    <m>\dfrac{-y^2+y}{3-2y-y^2}</m>
+                </p>
+
+                <answer>
+                    <p>
+                        <m>\dfrac{y}{y + 3}</m>
+                    </p>
+                    <p>
+                        The domain is <m>(-\infty,-3)\cup(-3,1)\cup(1,\infty)</m>.
+                    </p>
+                </answer>
+            </exercise>
+        </exercisegroup>
+
+        <exercisegroup>
+            <introduction>
+                <p>
+                    Multiply/Divide the rational expression as indicated and simplify your answer. 
+                    Also, find the domain of the expression. 
+                </p>
+            </introduction>
+
+            <exercise>
+                <p>
+                    <m>\dfrac{y}{y+10}\div 5y^{2}</m>
+                </p>
+
+                <answer>
+                    <p>
+                        <m>\dfrac{1}{5y(y + 10)}</m>
+                    </p>
+                    <p>
+                        The domain is <m>(-\infty,-10)\cup (-10,0)\cup(0,\infty)</m>.
+                    </p>
+                </answer>
+            </exercise>
+
+            <exercise>
+                <p>
+                    <m>\dfrac{6t^2 - 11t + 5}{20t^3-50t^2}\cdot \dfrac{10t^2 - 4t^3}{2t^2 - 8t}</m>
+                </p>
+
+                <answer>
+                    <p>
+                        <m>-\dfrac{(6t - 5)(t - 1)}{10t(t - 4)}</m>
+                    </p>
+                    <p>
+                        The domain is <m>\lp -\infty,0\rp \cup \lp 0, \dfrac{5}{2}\rp \cup\lp \dfrac{5}{2},4\rp\cup(4,\infty)</m>.
+                    </p>
+                </answer>
+            </exercise>
+
+            <exercise>
+                <p>
+                    <m>\lp 2r - 6\rp \div \lp 4r-12\rp</m>
+                </p>
+
+                <answer>
+                    <p>
+                        <m>\dfrac{1}{2}</m>
+                    </p>
+                    <p>
+                        The domain is <m>(-\infty,3)\cup(3,\infty)</m>.
+                    </p>
+                </answer>
+            </exercise>
+
+            <exercise>
+                <p>
+                    <m>12r\div \dfrac{3}{r^2}</m>
+                </p>
+
+                <answer>
+                    <p>
+                        <m>4r^{3}</m>
+                    </p>
+                    <p>
+                        The domain is <m>(-\infty,0)\cup(0,\infty)</m>.
+                    </p>
+                </answer>
+            </exercise>
+        </exercisegroup>
+
+        <exercise>
+            <p>
+                Simplify the following expression:
+                <md>
+                    \dfrac{1}{x+1} \div \dfrac{x+2}{x+1} \div \dfrac{x+3}{x+2} \div \dfrac{x+4}{x+3} \div \cdots \div \dfrac{x+35}{x+34} 
+                </md>
+            </p>
+
+            <answer>
+                <p>
+                    <m>\dfrac{1}{x + 35}</m>
+                </p>
+            </answer>
+        </exercise>
+
+        <exercisegroup>
+            <introduction>
+                <p>
+                    Add/subtract the rational expression as indicated and simplify your answer. 
+                    Also, find the domain of the expression. 
+                </p>
+            </introduction>
+
+            <exercise>
+                <p>
+                    <m>\dfrac{t}{t-7}- \dfrac{t+42}{t^2 - 7t}</m>
+                </p>
+
+                <answer>
+                    <p>
+                        <m>\dfrac{t + 6}{t}</m>
+                    </p>
+                    <p>
+                        The domain is <m>(-\infty,0)\cup(0,7)\cup(7,\infty)</m>.
+                    </p>
+                </answer>
+            </exercise>
+
+            <exercise>
+                <p>
+                    <m>-\dfrac{4}{x^2 - 4}- \dfrac{4}{x+2}+ \dfrac{1}{x-2}</m>
+                </p>
+
+                <answer>
+                    <p>
+                        <m>\dfrac{-3}{x + 2}</m>
+                    </p>
+                    <p>
+                        The domain is <m>(-\infty,-2)\cup(-2,2)\cup(2,\infty)</m>.
+                    </p>
+                </answer>
+            </exercise>
+
+            <exercise>
+                <p>
+                    <m>\dfrac{4x}{x+4}+ \dfrac{x}{x-4}- 5</m>
+                </p>
+
+                <answer>
+                    <p>
+                        <m>\dfrac{- 12x + 80}{(x + 4)(x - 4)}</m>
+                    </p>
+                    <p>
+                        The domain is <m>(-\infty,-4)\cup(-4,4)\cup(4,\infty)</m>.
+                    </p>
+                </answer>
+            </exercise>
+
+            <exercise>
+                <p>
+                    <m>\dfrac{1}{y+6}+ \dfrac{4}{y-3}</m>
+                </p>
+
+                <answer>
+                    <p>
+                        <m>\dfrac{5y + 21}{(y + 6)(y - 3)}</m>
+                    </p>
+                    <p>
+                        The domain is <m>(-\infty,-6)\cup(-6,3)\cup(3,\infty)</m>.
+                    </p>
+                </answer>
+            </exercise>
+        </exercisegroup>
+
+        <exercisegroup>
+            <introduction>
+                <p>
+                    Simplify the following complex fractions. 
+                    Also, find the domain of the expression. 
+                </p>
+            </introduction>
+
+            <exercise>
+                <p>
+                    <m>\dfrac{\quad 6 + \frac{1}{p}\quad }{p + 6}</m>
+                </p>
+
+                <answer>
+                    <p>
+                        <m>\dfrac{6p + 1}{p(p + 6)}</m>
+                    </p>
+                    <p>
+                        The domain is <m>(-\infty,-6)\cup(-6,0)\cup(0,\infty)</m>.
+                    </p>
+                </answer>
+            </exercise>
+
+            <exercise>
+                <p>
+                    <m>\dfrac{3}{\quad \frac{2}{t} - \frac{4}{t+5}\quad }</m>
+                </p>
+
+                <answer>
+                    <p>
+                        <m>\dfrac{3t(t + 5)}{-2t + 10}</m>
+                    </p>
+                    <p>
+                        The domain is <m>(-\infty,-5)\cup(-5,0)\cup(0,5)\cup(5,\infty)</m>.
+                    </p>
+                </answer>
+            </exercise>
+
+            <exercise>
+                <p>
+                    <m>\dfrac{\quad \frac{u}{\lp u-9\rp^{2}}\quad }{\frac{2u}{u^{2} - 81}}</m>
+                </p>
+
+                <answer>
+                    <p>
+                        <m>\dfrac{u + 9}{2(u - 9)}</m>
+                    </p>
+                    <p>
+                        The domain is <m>(-\infty,-9)\cup(-9,0)\cup(0,9)\cup(9,\infty)</m>.
+                    </p>
+                </answer>
+            </exercise>
+
+            <exercise>
+                <p>
+                    <m>\dfrac{\quad 2 + \frac{1}{y-2}\quad }{\frac{1}{y-2} - \frac{1}{8}}</m>
+                </p>
+
+                <answer>
+                    <p>
+                        <m>\dfrac{16y - 24}{-y + 10}</m>
+                    </p>
+                    <p>
+                        The domain is <m>(-\infty,2)\cup(2,10)\cup(10,\infty)</m>.
+                    </p>
+                </answer>
+            </exercise>
+        </exercisegroup>
+
+        <exercisegroup>
+            <introduction>
+                <p>
+                    Solve the following equations. 
+                    When in doubt, check your solution(s)!
+                </p>
+            </introduction>
+
+            <exercise>
+                <p>
+                    <m>\dfrac{3}{t}= 4 + \dfrac{23}{t}</m>
+                </p>
+
+                <answer>
+                    <p>
+                        <m>t = -5</m>
+                    </p>
+                </answer>
+            </exercise>
+
+            <exercise>
+                <p>
+                    <m>\dfrac{y}{2y+12}+ \dfrac{6}{y+6}= 2</m>
+                </p>
+
+                <answer>
+                    <p>
+                        <m>y = -4</m>
+                    </p>
+                </answer>
+            </exercise>
+
+            <exercise>
+                <p>
+                    <m>\dfrac{8}{x+6}- \dfrac{9}{x+9}= -\dfrac{9}{x^2 + 15x + 54}</m>
+                </p>
+
+                <answer>
+                    <p>
+                        <m>x = 27</m>
+                    </p>
+                </answer>
+            </exercise>
+
+            <exercise>
+                <p>
+                    <m>\dfrac{y-2}{y^2 + 2}= 0</m>
+                </p>
+
+                <answer>
+                    <p>
+                        <m>y = 2</m>
+                    </p>
+                </answer>
+            </exercise>
+        </exercisegroup>
+
+        <exercise>
+            <p>
+                In still water a tugboat can travel 15 miles per hour. 
+                It travels 42 miles upstream and then 42 miles downstream in a total time of 5.96 hours. 
+                Find the speed of the current. 
+            </p>
+
+            <answer>
+                <p>
+                    The speed of the current is approximately 3.69 miles per hour. 
+                </p>
+            </answer>
+        </exercise>
+
+        <exercise>
+            <p>
+                When there is a 11.8 miles-per-hour wind, an airplane can fly 770 miles with the wind in the same time that it can fly 702 miles against the wind. 
+                What is the speed of the plane when there is no wind? 
+            </p>
+
+            <answer>
+                <p>
+                    The speed of the plane when there is no wind is approximately 255.3 miles per hour. 
+                </p>
+            </answer>
+        </exercise>
+    </worksheet>
+
+    <p>
+        For your practice (and also to give you an idea of what the exam will be like), you can find the midterm exam #2 Richard gave to his MTH 95 last term. 
+        Feel free to use it as a practice run! 
+    </p>
+
+    <figure>
+      <caption>Richard's MTH 95 Midterm Exam #2 in Fall 2026 [<url href="https://drive.google.com/file/d/1F42X7m-2GxDBdejDrRHKuoHOk0tLunR7/view?usp=sharing">Click me</url> to see the solution!]</caption>
+      <interactive iframe="MTH95_Fall26_Midterm2.pdf" width="100%" aspect="8.5:11" />
+    </figure>
+
+</section>
