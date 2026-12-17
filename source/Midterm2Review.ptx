@@ -110,6 +110,92 @@
             </exercise>
         </exercisegroup>
 
+        <exercise>
+            <p>
+                The graphs of <m>s(x) = \frac{1}{5}x^2 - 2x + 10</m> (in blue) and <m>t(x) = -x + 40</m> (in red) are given in the diagram below: 
+            </p>
+
+            <image width="50%">
+                <latex-image>
+                    \begin{tikzpicture}
+                        \begin{axis}[
+                            xlabel={$x$},
+                            ylabel={$y$},
+                            xmin=-30, xmax=30,
+                            xtick={-30,-20,-10,0,10,20,30}, % Specify the x-axis tick marks with an increment of 5 units
+                            ymin=-5, ymax=60,
+                            axis lines=middle,
+                            axis equal image,
+                            grid=both,
+                            width=15cm, % Set the width of the graph
+                            height=8cm, % Set the height of the graph
+                            ]
+                            \addplot[domain=-30:30, samples=100, color=blue]{1/5*x^2 - 2*x + 10} node[left, pos=0.8]{\(y = s(x)\)};
+                            \addplot[domain=-30:30, samples=2, color=red]{-x + 40} node[left, pos=0.3]{\(y = t(x)\)};
+                            \addplot[mark=*] coordinates {(-10, 50)} node[below left]{\( (-10, 50) \)};
+                            \addplot[mark=*] coordinates {(15, 25)} node[above right]{\( (15, 25) \)};
+                        \end{axis}
+                    \end{tikzpicture}
+                </latex-image>
+            </image>
+
+            <p>
+                Use the diagram to answer the following questions: 
+                <ol marker="(a)">
+                    <li>
+                        <p>
+                            What are the <term>points</term> of intersection for these two functions? 
+                        </p>
+                    </li>
+                    <li>
+                        <p>
+                            Solve <m>s(x) = t(x)</m>. 
+                            Leave your answer as a solution set. 
+                        </p>
+                    </li>
+                    <li>
+                        <p>
+                            Solve <m>s(x) \gt t(x)</m>. 
+                            Leave your answer as an interval. 
+                        </p>
+                    </li>
+                    <li>
+                        <p>
+                            Solve <m>s(x) \leq t(x)</m>. 
+                            Leave your answer as an interval. 
+                        </p>
+                    </li>
+                </ol>
+            </p>
+
+            <answer>
+                <p>
+                    <ol marker="(a)">
+                        <li>
+                            <p>
+                                <m>(-10,50)</m> and <m>(15,25)</m>
+                            </p>
+                        </li>
+                        <li>
+                            <p>
+                                <m>\set{-10,15}</m>
+                            </p>
+                        </li>
+                        <li>
+                            <p>
+                                <m>(-\infty,-10)\cup(15,\infty)</m>
+                            </p>
+                        </li>
+                        <li>
+                            <p>
+                                <m>[-10,15]</m>
+                            </p>
+                        </li>
+                    </ol>
+                </p>
+            </answer>
+        </exercise>
+
         <exercisegroup>
             <introduction>
                 <p>

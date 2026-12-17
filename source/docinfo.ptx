@@ -26,9 +26,6 @@
     \newcommand{\R}{\mathbb R} 
 
     \newcommand{\ds}{\displaystyle}
-    
-    \newcommand{\v}[1]{\mathbf{#1}}
-    \newcommand{\c}[1]{\mathcal{#1}}
 
     \newcommand{\lp}{\left(}
     \newcommand{\rp}{\right)}
@@ -42,9 +39,9 @@
   <!-- for those in the next element. -->
   <latex-image-preamble> 
     \usepackage{tikz, pgfplots} 
-    \pgfplotsset{compat=1.18}
+    \pgfplotsset{compat=newest}
     \usetikzlibrary{positioning,matrix,arrows} 
-    \usetikzlibrary{shapes,decorations,shadows,fadings,patterns} 
+    \usetikzlibrary{calc,shapes,decorations,shadows,fadings,patterns} 
     \usetikzlibrary{decorations.markings} 
   </latex-image-preamble>
 
