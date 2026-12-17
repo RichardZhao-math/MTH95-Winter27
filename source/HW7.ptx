@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<worksheet xml:id="HW7" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <title>Written Homework #7</title>
+
+    <assemblage>
+        <p>
+            You are encouraged to work on this assignment collaboratively with your peers in class. 
+            You can also ask Richard for hints if you are stuck. 
+            Yet, you should write up your own work and submit it on D2L in <alert>one single PDF file</alert>. 
+            Show all of your work for full credits, and your work should be clearly written and organized. 
+        </p>
+
+        <p>
+            The written homework #7 is due on <alert>February 23, 2027</alert>. 
+        </p>
+
+        <p>
+            You can find a printable PDF copy of the homework here: 
+        </p>
+
+        <p>
+            This homework assignment cover some important concepts in section 12.4 and 12.5. 
+        </p>
+    </assemblage>
+
+    <exercise workspace="2.5in">
+        <p>
+            Simplify the following complex fraction.
+            <md>
+                \dfrac{\qquad \dfrac{6x}{x^2 - 25} - 5\qquad}{\dfrac{2}{x + 5} + \dfrac{1}{x - 5}}
+            </md>
+        </p>
+    </exercise>
+
+    <exercise workspace="2.5in">
+        <p>
+            Simplify the following complex fraction.
+            <md>
+                \frac{\qquad x^{-1}+ y^{-1} \qquad}{\left( x + y \right)^{-1}}
+            </md>
+        </p>
+    </exercise>
+
+    <pagebreak/>
+    
+    <exercise workspace="3.5in">
+        <p>
+            Solve the following rational equation.
+            Don't forget to check your solution(s).
+            <md>
+                \dfrac{x}{x - 3}= \dfrac{3}{x - 3}+ 9
+            </md>
+        </p>
+    </exercise>
+
+    <exercise workspace="3.5in">
+        <p>
+            Solve the following rational equation.
+            Don't forget to check your solution(s).
+            <md>
+                \dfrac{1}{x}- \dfrac{8}{2x - x^2}= \dfrac{x + 2}{x - 2}
+            </md>
+        </p>
+    </exercise>
+
+    <pagebreak/>
+    
+    <exercise workspace="3.5in">
+        <p>
+            There is a rational equation and a rational expression below. 
+            Identify which one is which. 
+            Then <term>solve</term> the rational equation and <term>simplify</term> the rational expression 
+            (the work should be highly identical since the problem is similar). 
+            <ol marker="(a)">
+                <li>
+                    <p>
+                        <m>\dfrac{3}{x - 5} + \dfrac{10}{x^2 - 25} - \dfrac{1}{x + 5}</m>
+                    </p>
+                </li>
+                <li>
+                    <p>
+                        <m>\dfrac{3}{x - 5} + \dfrac{10}{x^2 - 25} = \dfrac{1}{x + 5}</m>
+                    </p>
+                </li>
+            </ol>
+        </p>
+    </exercise>
+
+    <exercise workspace="3.5in">
+        <p>
+            A bicyclist rides 30 miles <em>against</em> a wind and returns 30 miles <em>with</em> the wind. 
+            His average speed for the return trip is 5 miles per hour faster. 
+            How fast did the cyclist ride against the wind if the total time of the trip was 5 hours. 
+        </p>
+    </exercise>
+
+</worksheet>

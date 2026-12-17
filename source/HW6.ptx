@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<worksheet xml:id="HW6" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <title>Written Homework #6</title>
+
+    <assemblage>
+        <p>
+            You are encouraged to work on this assignment collaboratively with your peers in class. 
+            You can also ask Richard for hints if you are stuck. 
+            Yet, you should write up your own work and submit it on D2L in <alert>one single PDF file</alert>. 
+            Show all of your work for full credits, and your work should be clearly written and organized. 
+        </p>
+
+        <p>
+            The written homework #6 is due on <alert>February 16, 2027</alert>. 
+        </p>
+
+        <p>
+            You can find a printable PDF copy of the homework here: 
+        </p>
+
+        <p>
+            This homework assignment cover some important concepts in section 12.2 and 12.3. 
+        </p>
+    </assemblage>
+
+    <exercise workspace="2.5in">
+        <p>
+            Simplify the following rational expression.
+            <md>
+                \dfrac{x^2 - 7x - 18}{2x^2 + 3x -2}
+            </md>
+        </p>
+    </exercise>
+
+    <exercise workspace="2.5in">
+        <p>
+            Multiply the following rational expressions and simplify your answer.
+            <md>
+                \dfrac{x^2 - 9}{x^2 - x - 6}\cdot \dfrac{x^2 + 5x + 6}{x^2 + x - 6}
+            </md>
+        </p>
+    </exercise>
+
+    <pagebreak/>
+    
+    <exercise workspace="3.5in">
+        <p>
+            Divide the following rational expressions and simplify your answer.
+            <md>
+                \dfrac{x^2 + 3x}{x^2 - 16}\div \dfrac{x^2 - 9}{x^2 + 2x - 8}
+            </md>
+        </p>
+    </exercise>
+
+    <exercise workspace="3.5in">
+        <p>
+            Add the following rational expressions and simplify your answer.
+            <md>
+                \frac{7x}{x^{2} + 2x - 8}+ \frac{3}{x^{2} - 3x + 2}
+            </md>
+        </p>
+    </exercise>
+
+    <pagebreak/>
+    
+    <exercise workspace="3.5in">
+        <p>
+            Subtract the following rational expressions and simplify your answer.
+            <md>
+                \dfrac{x - 1}{x^2 + x - 6}- \dfrac{x - 2}{x^2 + 4x + 3}
+            </md>
+        </p>
+    </exercise>
+
+    <exercise workspace="3.5in">
+        <p>
+            Perform the indicated operation with the following rational expression and simplify your answer.
+            <md>
+                \dfrac{2x + 3}{x + 1}\cdot \dfrac{x^2 + 4x - 5}{2x^2 + x - 3}- \dfrac{2}{x + 2}
+            </md>
+        </p>
+    </exercise>
+
+</worksheet>

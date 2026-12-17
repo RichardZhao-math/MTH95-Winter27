@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<worksheet xml:id="HW2" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <title>Written Homework #2</title>
+
+    <assemblage>
+        <p>
+            You are encouraged to work on this assignment collaboratively with your peers in class. 
+            You can also ask Richard for hints if you are stuck. 
+            Yet, you should write up your own work and submit it on D2L in <alert>one single PDF file</alert>. 
+            Show all of your work for full credits, and your work should be clearly written and organized. 
+        </p>
+
+        <p>
+            The written homework #2 is due on <alert>January 19, 2027</alert>. 
+        </p>
+
+        <p>
+            You can find a printable PDF copy of the homework here: 
+        </p>
+
+        <p>
+            This homework assignment cover some important concepts in section 10.4, 10.5, 10.6, and 10.7. 
+        </p>
+    </assemblage>
+    
+    <exercise workspace="2.5in">
+        <p>
+            Factor the expression <m>7x^{9} - 28x^{8} + 21x^{7}</m> <em>completely</em>.
+            Show enough work to convince Richard that you have understood the concept.
+        </p>
+    </exercise>
+
+    <exercise workspace="2.5in">
+        <p>
+            Factor the expression <m>x^{2} - 14x + 49 - 64y^{2}</m> <em>completely</em>.
+            Show enough work to convince Richard that you have understood the concept.
+        </p>
+    </exercise>
+
+    <pagebreak/>
+
+    <exercise workspace="3.5in">
+        <p>
+            Solve the equation <m>(x - 1)(x + 4) = -6</m>. 
+        </p>
+    </exercise>
+
+    <exercise workspace="3.5in">
+        <p>
+            Solve the equation <m>48x^{46}- 3x^{44}= 0</m>.
+        </p>
+    </exercise>
+
+    <pagebreak/>
+    
+    <exercise workspace="3.5in">
+        <p>
+            Give an example of a cubic equation that has three solutions: one solution is <m>x = 4</m>, the second solution is <m>x = -2</m>, and the third solution is <m>x =\frac{2}{3}</m>.
+        </p>
+    </exercise>
+
+    <exercise workspace="3.5in">
+        <p>
+            There is a rectangular lot in the garden, with 6ft in length and 4 ft in width.
+            You plan to expand the lot by an equal length around its four sides, and make the area of the expanded rectangle 48 ft<m>^2</m>.
+            How long should you expand the original lot in four directions?
+        </p>
+
+        <image width="50%">
+            <latex-image>
+                \begin{tikzpicture}
+                    % Inner rectangle (6 ft by 4 ft)
+                    \draw[ultra thick] (0,0) rectangle (6,4);
+                    
+                    % Outer rectangle with border x
+                    \draw[blue,ultra thick] (-1,-1) rectangle (7,5);
+                    
+                    % Labels inside inner rectangle
+                    \node at (3,0.35) {6 ft};
+                    \node[rotate=90] at (5.6,2) {4 ft};
+                    
+                    % Dashed extension lines with x labels
+                    \draw[dashed] (3,4) -- (3,5);
+                    \node at (2.75,4.5) {$x$};
+                    
+                    \draw[dashed] (3,0) -- (3,-1);
+                    \node at (2.75,-0.5) {$x$};
+                    
+                    \draw[dashed] (0,2) -- (-1,2);
+                    \node at (-0.5,1.7) {$x$};
+                    
+                    \draw[dashed] (6,2) -- (7,2);
+                    \node at (6.5,1.7) {$x$};
+                \end{tikzpicture}
+            </latex-image>
+        </image>
+    </exercise>
+
+</worksheet>
