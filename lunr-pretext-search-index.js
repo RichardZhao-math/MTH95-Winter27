@@ -73,6 +73,420 @@ var ptx_lunr_docs = [
   "body": " Factor the trinomial . Show enough work to convince Richard that you have understood the concept.  "
 },
 {
+  "id": "HW2",
+  "level": "1",
+  "url": "HW2.html",
+  "type": "Worksheet",
+  "number": "1.2",
+  "title": "Written Homework #2",
+  "body": " Written Homework #2   You are encouraged to work on this assignment collaboratively with your peers in class. You can also ask Richard for hints if you are stuck. Yet, you should write up your own work and submit it on D2L in one single PDF file . Show all of your work for full credits, and your work should be clearly written and organized.  The written homework #2 is due on January 19, 2027 .  You can find a printable PDF copy of the homework here:  This homework assignment cover some important concepts in section 10.4, 10.5, 10.6, and 10.7.    Factor the expression  completely . Show enough work to convince Richard that you have understood the concept.    Factor the expression  completely . Show enough work to convince Richard that you have understood the concept.    Solve the equation .    Solve the equation .    Give an example of a cubic equation that has three solutions: one solution is , the second solution is , and the third solution is .    There is a rectangular lot in the garden, with 6ft in length and 4 ft in width. You plan to expand the lot by an equal length around its four sides, and make the area of the expanded rectangle 48 ft . How long should you expand the original lot in four directions?      "
+},
+{
+  "id": "HW2-3",
+  "level": "2",
+  "url": "HW2.html#HW2-3",
+  "type": "Worksheet Exercise",
+  "number": "1.2.1",
+  "title": "",
+  "body": " Factor the expression  completely . Show enough work to convince Richard that you have understood the concept.  "
+},
+{
+  "id": "HW2-4",
+  "level": "2",
+  "url": "HW2.html#HW2-4",
+  "type": "Worksheet Exercise",
+  "number": "1.2.2",
+  "title": "",
+  "body": " Factor the expression  completely . Show enough work to convince Richard that you have understood the concept.  "
+},
+{
+  "id": "HW2-5",
+  "level": "2",
+  "url": "HW2.html#HW2-5",
+  "type": "Worksheet Exercise",
+  "number": "1.2.3",
+  "title": "",
+  "body": " Solve the equation .  "
+},
+{
+  "id": "HW2-6",
+  "level": "2",
+  "url": "HW2.html#HW2-6",
+  "type": "Worksheet Exercise",
+  "number": "1.2.4",
+  "title": "",
+  "body": " Solve the equation .  "
+},
+{
+  "id": "HW2-7",
+  "level": "2",
+  "url": "HW2.html#HW2-7",
+  "type": "Worksheet Exercise",
+  "number": "1.2.5",
+  "title": "",
+  "body": " Give an example of a cubic equation that has three solutions: one solution is , the second solution is , and the third solution is .  "
+},
+{
+  "id": "HW2-8",
+  "level": "2",
+  "url": "HW2.html#HW2-8",
+  "type": "Worksheet Exercise",
+  "number": "1.2.6",
+  "title": "",
+  "body": " There is a rectangular lot in the garden, with 6ft in length and 4 ft in width. You plan to expand the lot by an equal length around its four sides, and make the area of the expanded rectangle 48 ft . How long should you expand the original lot in four directions?     "
+},
+{
+  "id": "HW3",
+  "level": "1",
+  "url": "HW3.html",
+  "type": "Worksheet",
+  "number": "1.3",
+  "title": "Written Homework #3",
+  "body": " Written Homework #3   You are encouraged to work on this assignment collaboratively with your peers in class. You can also ask Richard for hints if you are stuck. Yet, you should write up your own work and submit it on D2L in one single PDF file . Show all of your work for full credits, and your work should be clearly written and organized.  The written homework #3 is due on January 26, 2027 .  You can find a printable PDF copy of the homework here:  This homework assignment cover some important concepts in section 11.1 and 11.2.    Let be the number of ducks in a lake years after 1990. Explain the meaning of the statement in this context.    Suppose that is the function that the phone company uses to determine what your bill will be (in dollars) for a long-distance phone call that lasts minutes. Each call costs a fixed price of $2.65 plus 11 cents per minutes. Write a formula for this linear function .    Let be a function defined by ,   Evaluate . Show your work.    Solve . Show your work.       Let and be defined by the following table:                                  Find the value of the following expression:     A function is graphed below. Find its domain and range .       Find the domain of the function defined by    "
+},
+{
+  "id": "HW3-3",
+  "level": "2",
+  "url": "HW3.html#HW3-3",
+  "type": "Worksheet Exercise",
+  "number": "1.3.1",
+  "title": "",
+  "body": " Let be the number of ducks in a lake years after 1990. Explain the meaning of the statement in this context.  "
+},
+{
+  "id": "HW3-4",
+  "level": "2",
+  "url": "HW3.html#HW3-4",
+  "type": "Worksheet Exercise",
+  "number": "1.3.2",
+  "title": "",
+  "body": " Suppose that is the function that the phone company uses to determine what your bill will be (in dollars) for a long-distance phone call that lasts minutes. Each call costs a fixed price of $2.65 plus 11 cents per minutes. Write a formula for this linear function .  "
+},
+{
+  "id": "HW3-5",
+  "level": "2",
+  "url": "HW3.html#HW3-5",
+  "type": "Worksheet Exercise",
+  "number": "1.3.3",
+  "title": "",
+  "body": " Let be a function defined by ,   Evaluate . Show your work.    Solve . Show your work.     "
+},
+{
+  "id": "HW3-6",
+  "level": "2",
+  "url": "HW3.html#HW3-6",
+  "type": "Worksheet Exercise",
+  "number": "1.3.4",
+  "title": "",
+  "body": " Let and be defined by the following table:                                  Find the value of the following expression:   "
+},
+{
+  "id": "HW3-7",
+  "level": "2",
+  "url": "HW3.html#HW3-7",
+  "type": "Worksheet Exercise",
+  "number": "1.3.5",
+  "title": "",
+  "body": " A function is graphed below. Find its domain and range .     "
+},
+{
+  "id": "HW3-8",
+  "level": "2",
+  "url": "HW3.html#HW3-8",
+  "type": "Worksheet Exercise",
+  "number": "1.3.6",
+  "title": "",
+  "body": " Find the domain of the function defined by   "
+},
+{
+  "id": "HW5",
+  "level": "1",
+  "url": "HW5.html",
+  "type": "Worksheet",
+  "number": "1.4",
+  "title": "Written Homework #5",
+  "body": " Written Homework #5   You are encouraged to work on this assignment collaboratively with your peers in class. You can also ask Richard for hints if you are stuck. Yet, you should write up your own work and submit it on D2L in one single PDF file . Show all of your work for full credits, and your work should be clearly written and organized.  The written homework #5 is due on February 9, 2027 .  You can find a printable PDF copy of the homework here:  This homework assignment cover some important concepts in section 11.5 and 12.1.    In your own words, describe what a function is.   In your description, I am looking for (1) what exactly is a function, and (2) what property must a function satisfy.      There are six graphs below. Which one(s) represent the graph of a function?                                             Determine if the following set of ordered pairs represents a function. What are their domain and range?    Determine if the following set of ordered pairs represents a function. What are their domain and range?    Let be a rational function defined as What is the domain of ?    Find the domain and the range of the rational function whose graph is given below.      "
+},
+{
+  "id": "HW5-3",
+  "level": "2",
+  "url": "HW5.html#HW5-3",
+  "type": "Worksheet Exercise",
+  "number": "1.4.1",
+  "title": "",
+  "body": " In your own words, describe what a function is.   In your description, I am looking for (1) what exactly is a function, and (2) what property must a function satisfy.   "
+},
+{
+  "id": "HW5-4",
+  "level": "2",
+  "url": "HW5.html#HW5-4",
+  "type": "Worksheet Exercise",
+  "number": "1.4.2",
+  "title": "",
+  "body": "  There are six graphs below. Which one(s) represent the graph of a function?                                           "
+},
+{
+  "id": "HW5-5",
+  "level": "2",
+  "url": "HW5.html#HW5-5",
+  "type": "Worksheet Exercise",
+  "number": "1.4.3",
+  "title": "",
+  "body": " Determine if the following set of ordered pairs represents a function. What are their domain and range?  "
+},
+{
+  "id": "HW5-6",
+  "level": "2",
+  "url": "HW5.html#HW5-6",
+  "type": "Worksheet Exercise",
+  "number": "1.4.4",
+  "title": "",
+  "body": " Determine if the following set of ordered pairs represents a function. What are their domain and range?  "
+},
+{
+  "id": "HW5-7",
+  "level": "2",
+  "url": "HW5.html#HW5-7",
+  "type": "Worksheet Exercise",
+  "number": "1.4.5",
+  "title": "",
+  "body": " Let be a rational function defined as What is the domain of ?  "
+},
+{
+  "id": "HW5-8",
+  "level": "2",
+  "url": "HW5.html#HW5-8",
+  "type": "Worksheet Exercise",
+  "number": "1.4.6",
+  "title": "",
+  "body": " Find the domain and the range of the rational function whose graph is given below.     "
+},
+{
+  "id": "HW6",
+  "level": "1",
+  "url": "HW6.html",
+  "type": "Worksheet",
+  "number": "1.5",
+  "title": "Written Homework #6",
+  "body": " Written Homework #6   You are encouraged to work on this assignment collaboratively with your peers in class. You can also ask Richard for hints if you are stuck. Yet, you should write up your own work and submit it on D2L in one single PDF file . Show all of your work for full credits, and your work should be clearly written and organized.  The written homework #6 is due on February 16, 2027 .  You can find a printable PDF copy of the homework here:  This homework assignment cover some important concepts in section 12.2 and 12.3.    Simplify the following rational expression.     Multiply the following rational expressions and simplify your answer.     Divide the following rational expressions and simplify your answer.     Add the following rational expressions and simplify your answer.     Subtract the following rational expressions and simplify your answer.     Perform the indicated operation with the following rational expression and simplify your answer.    "
+},
+{
+  "id": "HW6-3",
+  "level": "2",
+  "url": "HW6.html#HW6-3",
+  "type": "Worksheet Exercise",
+  "number": "1.5.1",
+  "title": "",
+  "body": " Simplify the following rational expression.   "
+},
+{
+  "id": "HW6-4",
+  "level": "2",
+  "url": "HW6.html#HW6-4",
+  "type": "Worksheet Exercise",
+  "number": "1.5.2",
+  "title": "",
+  "body": " Multiply the following rational expressions and simplify your answer.   "
+},
+{
+  "id": "HW6-5",
+  "level": "2",
+  "url": "HW6.html#HW6-5",
+  "type": "Worksheet Exercise",
+  "number": "1.5.3",
+  "title": "",
+  "body": " Divide the following rational expressions and simplify your answer.   "
+},
+{
+  "id": "HW6-6",
+  "level": "2",
+  "url": "HW6.html#HW6-6",
+  "type": "Worksheet Exercise",
+  "number": "1.5.4",
+  "title": "",
+  "body": " Add the following rational expressions and simplify your answer.   "
+},
+{
+  "id": "HW6-7",
+  "level": "2",
+  "url": "HW6.html#HW6-7",
+  "type": "Worksheet Exercise",
+  "number": "1.5.5",
+  "title": "",
+  "body": " Subtract the following rational expressions and simplify your answer.   "
+},
+{
+  "id": "HW6-8",
+  "level": "2",
+  "url": "HW6.html#HW6-8",
+  "type": "Worksheet Exercise",
+  "number": "1.5.6",
+  "title": "",
+  "body": " Perform the indicated operation with the following rational expression and simplify your answer.   "
+},
+{
+  "id": "HW7",
+  "level": "1",
+  "url": "HW7.html",
+  "type": "Worksheet",
+  "number": "1.6",
+  "title": "Written Homework #7",
+  "body": " Written Homework #7   You are encouraged to work on this assignment collaboratively with your peers in class. You can also ask Richard for hints if you are stuck. Yet, you should write up your own work and submit it on D2L in one single PDF file . Show all of your work for full credits, and your work should be clearly written and organized.  The written homework #7 is due on February 23, 2027 .  You can find a printable PDF copy of the homework here:  This homework assignment cover some important concepts in section 12.4 and 12.5.    Simplify the following complex fraction.     Simplify the following complex fraction.     Solve the following rational equation. Don't forget to check your solution(s).     Solve the following rational equation. Don't forget to check your solution(s).     There is a rational equation and a rational expression below. Identify which one is which. Then solve the rational equation and simplify the rational expression (the work should be highly identical since the problem is similar).                A bicyclist rides 30 miles against a wind and returns 30 miles with the wind. His average speed for the return trip is 5 miles per hour faster. How fast did the cyclist ride against the wind if the total time of the trip was 5 hours.   "
+},
+{
+  "id": "HW7-3",
+  "level": "2",
+  "url": "HW7.html#HW7-3",
+  "type": "Worksheet Exercise",
+  "number": "1.6.1",
+  "title": "",
+  "body": " Simplify the following complex fraction.   "
+},
+{
+  "id": "HW7-4",
+  "level": "2",
+  "url": "HW7.html#HW7-4",
+  "type": "Worksheet Exercise",
+  "number": "1.6.2",
+  "title": "",
+  "body": " Simplify the following complex fraction.   "
+},
+{
+  "id": "HW7-5",
+  "level": "2",
+  "url": "HW7.html#HW7-5",
+  "type": "Worksheet Exercise",
+  "number": "1.6.3",
+  "title": "",
+  "body": " Solve the following rational equation. Don't forget to check your solution(s).   "
+},
+{
+  "id": "HW7-6",
+  "level": "2",
+  "url": "HW7.html#HW7-6",
+  "type": "Worksheet Exercise",
+  "number": "1.6.4",
+  "title": "",
+  "body": " Solve the following rational equation. Don't forget to check your solution(s).   "
+},
+{
+  "id": "HW7-7",
+  "level": "2",
+  "url": "HW7.html#HW7-7",
+  "type": "Worksheet Exercise",
+  "number": "1.6.5",
+  "title": "",
+  "body": " There is a rational equation and a rational expression below. Identify which one is which. Then solve the rational equation and simplify the rational expression (the work should be highly identical since the problem is similar).              "
+},
+{
+  "id": "HW7-8",
+  "level": "2",
+  "url": "HW7.html#HW7-8",
+  "type": "Worksheet Exercise",
+  "number": "1.6.6",
+  "title": "",
+  "body": " A bicyclist rides 30 miles against a wind and returns 30 miles with the wind. His average speed for the return trip is 5 miles per hour faster. How fast did the cyclist ride against the wind if the total time of the trip was 5 hours.  "
+},
+{
+  "id": "HW9",
+  "level": "1",
+  "url": "HW9.html",
+  "type": "Worksheet",
+  "number": "1.7",
+  "title": "Written Homework #9",
+  "body": " Written Homework #9   You are encouraged to work on this assignment collaboratively with your peers in class. You can also ask Richard for hints if you are stuck. Yet, you should write up your own work and submit it on D2L in one single PDF file . Show all of your work for full credits, and your work should be clearly written and organized.  The written homework #9 is due on March 9, 2027 .  You can find a printable PDF copy of the homework here:  This homework assignment cover some important concepts in section 13.2, 13.3, and 13.4.    The graph of a parabola is given. Find the equation for this parabola in the vertex form .       Graph the quadratic function Make sure to mark the vertex, -intercepts (if any), and the -intercept on your graph.       Solve the quadratic equation by completing the square .    If a ball is thrown straight up with a speed of 48 ft\/sec, its height at time (in seconds) is given by Find the maximum height the ball reaches.    Solve the equation .    Solve the equation .   "
+},
+{
+  "id": "HW9-3",
+  "level": "2",
+  "url": "HW9.html#HW9-3",
+  "type": "Worksheet Exercise",
+  "number": "1.7.1",
+  "title": "",
+  "body": " The graph of a parabola is given. Find the equation for this parabola in the vertex form .     "
+},
+{
+  "id": "HW9-4",
+  "level": "2",
+  "url": "HW9.html#HW9-4",
+  "type": "Worksheet Exercise",
+  "number": "1.7.2",
+  "title": "",
+  "body": " Graph the quadratic function Make sure to mark the vertex, -intercepts (if any), and the -intercept on your graph.     "
+},
+{
+  "id": "HW9-5",
+  "level": "2",
+  "url": "HW9.html#HW9-5",
+  "type": "Worksheet Exercise",
+  "number": "1.7.3",
+  "title": "",
+  "body": " Solve the quadratic equation by completing the square .  "
+},
+{
+  "id": "HW9-6",
+  "level": "2",
+  "url": "HW9.html#HW9-6",
+  "type": "Worksheet Exercise",
+  "number": "1.7.4",
+  "title": "",
+  "body": " If a ball is thrown straight up with a speed of 48 ft\/sec, its height at time (in seconds) is given by Find the maximum height the ball reaches.  "
+},
+{
+  "id": "HW9-7",
+  "level": "2",
+  "url": "HW9.html#HW9-7",
+  "type": "Worksheet Exercise",
+  "number": "1.7.5",
+  "title": "",
+  "body": " Solve the equation .  "
+},
+{
+  "id": "HW9-8",
+  "level": "2",
+  "url": "HW9.html#HW9-8",
+  "type": "Worksheet Exercise",
+  "number": "1.7.6",
+  "title": "",
+  "body": " Solve the equation .  "
+},
+{
+  "id": "HW10",
+  "level": "1",
+  "url": "HW10.html",
+  "type": "Worksheet",
+  "number": "1.8",
+  "title": "Written Homework #10",
+  "body": " Written Homework #10   You are encouraged to work on this assignment collaboratively with your peers in class. You can also ask Richard for hints if you are stuck. Yet, you should write up your own work and submit it on D2L in one single PDF file . Show all of your work for full credits, and your work should be clearly written and organized.  The written homework #10 is due on March 16, 2027 .  You can find a printable PDF copy of the homework here:  This homework assignment cover some important concepts in section 13.6 and 13.7.    Solve the compound inequality algebraically     Solve the compound inequality algebraically     Equations (in blue) and (in red) are graphed below.     Use the diagram to answer the following questions:   Solve the equation . Leave your answer as a solutions set.    Solve the inequality . Leave your answer as an interval.    Solve the inequality . Leave your answer as an interval.      "
+},
+{
+  "id": "HW10-3",
+  "level": "2",
+  "url": "HW10.html#HW10-3",
+  "type": "Worksheet Exercise",
+  "number": "1.8.1",
+  "title": "",
+  "body": " Solve the compound inequality algebraically   "
+},
+{
+  "id": "HW10-4",
+  "level": "2",
+  "url": "HW10.html#HW10-4",
+  "type": "Worksheet Exercise",
+  "number": "1.8.2",
+  "title": "",
+  "body": " Solve the compound inequality algebraically   "
+},
+{
+  "id": "HW10-5",
+  "level": "2",
+  "url": "HW10.html#HW10-5",
+  "type": "Worksheet Exercise",
+  "number": "1.8.3",
+  "title": "",
+  "body": " Equations (in blue) and (in red) are graphed below.     Use the diagram to answer the following questions:   Solve the equation . Leave your answer as a solutions set.    Solve the inequality . Leave your answer as an interval.    Solve the inequality . Leave your answer as an interval.     "
+},
+{
   "id": "Midterm1Review",
   "level": "1",
   "url": "Midterm1Review.html",
