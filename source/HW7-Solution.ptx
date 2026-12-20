@@ -1,0 +1,238 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<worksheet xml:id="HW7-Solution" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <title>Written Homework #7</title>
+
+    <assemblage>
+        <p>
+            You are encouraged to work on this assignment collaboratively with your peers in class. 
+            You can also ask Richard for hints if you are stuck. 
+            Yet, you should write up your own work and submit it on D2L in <alert>one single PDF file</alert>. 
+            Show all of your work for full credits, and your work should be clearly written and organized. 
+        </p>
+
+        <p>
+            The written homework #7 is due on <alert>February 23, 2027</alert>. 
+        </p>
+
+        <p>
+            You can find a printable PDF copy of the homework here: 
+        </p>
+
+        <p>
+            This homework assignment cover some important concepts in section 12.4 and 12.5. 
+        </p>
+    </assemblage>
+
+    <exercise workspace="2.5in">
+        <p>
+            Simplify the following complex fraction.
+            <md>
+                \bfrac{\dfrac{6x}{x^2 - 25} - 5}{\dfrac{2}{x + 5} + \dfrac{1}{x - 5}}
+            </md>
+        </p>
+
+        <solution>
+            <p>
+                <md>
+                    <mrow> \amp\quad\,\, \bfrac{\lp \dfrac{6x}{(x + 5)(x - 5)} - 5 \rp \cdot {\color{blue}(x + 5)(x - 5)}}{\lp \dfrac{2}{x + 5} + \dfrac{1}{x - 5} \rp \cdot {\color{blue}(x + 5)(x - 5)}} </mrow>
+                    <mrow> \amp= \bfrac{\dfrac{6x}{\rcancel{(x + 5)(x - 5)}} \cdot \rcancel{\color{blue}(x + 5)(x - 5)} - 5 \cdot {\color{blue}(x + 5)(x - 5)}}{\dfrac{2}{\rcancel{x + 5}} \cdot {\color{blue}\rcancel{(x + 5)}(x - 5)} + \dfrac{1}{\rcancel{x - 5}} \cdot {\color{blue}(x + 5)\rcancel{(x - 5)}}} </mrow>
+                    <mrow> \amp= \bfrac{6x - 5(x + 5)(x - 5)}{2(x - 5) + (x + 5)} </mrow>
+                    <mrow> \amp= \bfrac{6x - 5x^2 + 125}{3x - 5} </mrow>
+                </md>
+                We cannot simplify the fraction further since the numerator is not factorable. 
+            </p>
+        </solution>
+    </exercise>
+
+    <exercise workspace="2.5in">
+        <p>
+            Simplify the following complex fraction.
+            <md>
+                \bfrac{x^{-1}+ y^{-1}}{\left( x + y \right)^{-1}}
+            </md>
+        </p>
+
+        <solution>
+            <p>
+                <md>
+                    <mrow> \amp\quad\,\, \bfrac{x^{-1}+ y^{-1}}{\left( x + y \right)^{-1}}</mrow>
+                    <mrow> \amp= \bfrac{\dfrac{1 \cdot {\color{blue} y}}{x \cdot {\color{blue} y}} + \dfrac{1 \cdot {\color{blue} x}}{y \cdot {\color{blue} x}}}{\dfrac{1}{x + y}}</mrow>
+                    <mrow> \amp= \bfrac{\dfrac{x + y}{xy}}{\dfrac{1}{x + y}} </mrow>
+                    <mrow> \amp= \frac{x + y}{xy} \div \frac{1}{x + y} </mrow>
+                    <mrow> \amp= \frac{x + y}{xy} \cdot \frac{x + y}{1} </mrow>
+                    <mrow> \amp= \frac{(x + y)^2}{xy} </mrow>
+                </md>
+            </p>
+        </solution>
+    </exercise>
+
+    <pagebreak/>
+    
+    <exercise workspace="3.5in">
+        <p>
+            Solve the following rational equation.
+            Don't forget to check your solution(s).
+            <md>
+                \frac{x}{x - 3}= \frac{3}{x - 3}+ 9
+            </md>
+        </p>
+
+        <solution>
+            <p>
+                <md>
+                    <mrow> {\color{blue} \rcancel{(x - 3)}} \cdot \frac{x}{x - 3} \amp= \lp \frac{3}{x - 3}+ 9 \rp \cdot {\color{blue} (x - 3)} </mrow>
+                    <mrow> x \amp= \frac{3}{\color{blue} \rcancel{x - 3}} = 9{\color{blue} (x - 3)} </mrow>
+                    <mrow> x \amp= 3 + 9(x - 3) </mrow>
+                    <mrow> x \amp= 9x - 24 </mrow>
+                    <mrow> -8x \amp= -24 </mrow>
+                    <mrow> x \amp= 3 </mrow>
+                </md>
+                Yet, <m>x = 3</m> would make the denominator zero in the original equation, so it is not a valid solution. 
+            </p>
+            <p>
+                Hence, the solution set is <m>\emptyset</m>. 
+            </p>
+        </solution>
+    </exercise>
+
+    <exercise workspace="3.5in">
+        <p>
+            Solve the following rational equation.
+            Don't forget to check your solution(s).
+            <md>
+                \frac{1}{x}- \frac{8}{2x - x^2}= \frac{x + 2}{x - 2}
+            </md>
+        </p>
+
+        <solution>
+            <p>
+                <md>
+                    <mrow> \frac{1}{x} + \frac{8}{x(x - 2)} \amp= \frac{x + 2}{x - 2} </mrow>
+                    <mrow> {\color{blue} x(x - 2)} \cdot \lp \frac{1}{x} + \frac{8}{x(x - 2)} \rp \amp= \frac{x + 2}{x - 2} \cdot {\color{blue} x(x - 2)} </mrow>
+                    <mrow> {\color{blue} \rcancel{x}(x - 2)} \cdot \frac{1}{\rcancel{x}} + {\color{blue} \rcancel{x(x - 2)}} \cdot \frac{8}{\rcancel{x(x - 2)}} \amp= \frac{x + 2}{\rcancel{x - 2}} \cdot {\color{blue} x\rcancel{(x - 2)}} </mrow>
+                    <mrow> (x - 2) + 8 \amp= x(x + 2) </mrow>
+                    <mrow> x + 6 \amp= x^2 + 2x </mrow>
+                    <mrow> 0 \amp= x^2 + x - 6 </mrow>
+                    <mrow> 0 \amp= (x + 3)(x - 2) </mrow>
+                    <mrow> x = -3 \quad \amp\text{or} \quad x = 2 </mrow>
+                </md>
+                Yet, <m>x = 2</m> would make the denominator zero in the original equation, so it is not a valid solution. 
+            </p>
+            <p>
+                Hence, the solution set is <m>\{-3\}</m>.
+            </p>
+        </solution>
+    </exercise>
+
+    <pagebreak/>
+    
+    <exercise workspace="3.5in">
+        <p>
+            There is a rational equation and a rational expression below. 
+            Identify which one is which. 
+            Then <term>solve</term> the rational equation and <term>simplify</term> the rational expression 
+            (the work should be highly identical since the problem is similar). 
+            <ol marker="(a)">
+                <li>
+                    <p>
+                        <m>\dfrac{3}{x - 5} + \dfrac{10}{x^2 - 25} - \dfrac{1}{x + 5}</m>
+                    </p>
+                </li>
+                <li>
+                    <p>
+                        <m>\dfrac{3}{x - 5} + \dfrac{10}{x^2 - 25} = \dfrac{1}{x + 5}</m>
+                    </p>
+                </li>
+            </ol>
+        </p>
+
+        <solution>
+            <p>
+                Part (a) is a rational <term>expression</term> and part (b) is a rational <term>equation</term>. 
+            </p>
+
+            <p>
+                (a) 
+                <md>
+                    <mrow> \amp\quad\,\, \frac{3}{x - 5} + \frac{10}{x^2 - 25} - \frac{1}{x + 5}</mrow>
+                    <mrow> \amp= \frac{3 {\color{blue} (x + 5)}}{{\color{blue} (}x - 5{\color{blue}) (x + 5)}} + \frac{10}{(x - 5)(x + 5)} - \frac{1 {\color{blue} (x - 5)}}{{\color{blue} (}x + 5 {\color{blue}) (x - 5)}}</mrow>
+                    <mrow> \amp= \frac{3(x + 5) + 10 - 1(x - 5)}{(x - 5)(x + 5)}</mrow>
+                    <mrow> \amp= \frac{2x + 30}{(x - 5)(x + 5)} </mrow>
+                </md>
+            </p>
+
+            <p>
+                (b)
+                <md>
+                    <mrow> \frac{3}{x - 5} + \frac{10}{x^2 - 25} \amp= \frac{1}{x + 5} </mrow>
+                    <mrow> \frac{3}{x - 5} + \frac{10}{x^2 - 25} - \frac{1}{x + 5} \amp= 0 </mrow>
+                    <mrow> \frac{2x + 30}{(x - 5)(x + 5)} \amp= 0 </mrow>
+                    <mrow> \rcancel{{\color{blue} (x - 5)(x + 5)}} \cdot\frac{2x + 30}{\rcancel{(x - 5)(x + 5)}} \amp= 0 \cdot {\color{blue} (x - 5)(x + 5)}</mrow>
+                    <mrow> 2x + 30 \amp= 0 </mrow>
+                    <mrow> x \amp= -15 </mrow>
+                </md>
+            </p>
+        </solution>
+    </exercise>
+
+    <exercise workspace="3.5in">
+        <p>
+            A bicyclist rides 30 miles <em>against</em> a wind and returns 30 miles <em>with</em> the wind. 
+            His average speed for the return trip is 5 miles per hour faster. 
+            How fast did the cyclist ride against the wind if the total time of the trip was 5 hours. 
+        </p>
+
+        <solution>
+            <p>
+                Let <m>x</m> be the speed of the bicyclist riding against the wind. 
+                Then we can fill out the following table: 
+            </p>
+
+            <tabular halign="center">
+                <col right="minor"/>
+                <col right="minor"/>
+                <col right="minor"/>
+                <col/>
+                <row header="yes" bottom="medium">
+                    <cell></cell>
+                    <cell>Distance</cell>
+                    <cell>Rate</cell>
+                    <cell>Time</cell>
+                </row>
+                <row bottom="minor">
+                    <cell>Against wind</cell>
+                    <cell><m>30</m></cell>
+                    <cell><m>x</m></cell>
+                    <cell><m>\rule[-1.2em]{0pt}{3.2em}\dfrac{30}{x}</m></cell>
+                </row>
+                <row>
+                    <cell>With wind</cell>
+                    <cell><m>30</m></cell>
+                    <cell><m>x + 5</m></cell>
+                    <cell><m>\rule[-1.2em]{0pt}{3.2em}\dfrac{30}{x + 5}</m></cell>
+                </row>
+            </tabular>
+
+            <p>
+                The total time of the trip is 5 hours, so we obtain the following equation: 
+                <md>
+                    <mrow> {\color{blue} x(x + 5)} \cdot {\color{blue} \bigg(} \frac{30}{x} + \frac{30}{x + 5} {\color{blue} \bigg)} \amp= 5 \cdot {\color{blue} x(x + 5)}</mrow>
+                    <mrow> {\color{blue} \rcancel{{\color{blue} x}}(x + 5) \cdot} \frac{30}{\rcancel{x}} + {\color{blue} x\rcancel{{\color{blue} (x + 5)}} \cdot} \frac{30}{\rcancel{x + 5}} \amp= 5 {\color{blue} \cdot x(x + 5)}</mrow>
+                    <mrow> 30(x + 5) + 30x \amp= 5x(x + 5) </mrow>
+                    <mrow> 60x + 150 \amp= 5x^2 + 25x </mrow>
+                    <mrow> 5x^2 - 35x - 150 \amp= 0 </mrow>
+                    <mrow> 5(x - 10)(x + 3) \amp= 0 </mrow>
+                    <mrow> x = 10 \quad \amp\text{or} \quad x = -3 </mrow>
+                </md>
+                Yet, since <m>x</m> represents the speed in this context, it cannot be negative. 
+                That is, we discard <m>x = -3</m>.
+            </p>
+
+            <p>
+                Hence, the speed of the bicyclist riding against the wind is 10 mph.
+            </p>
+        </solution>
+    </exercise>
+
+</worksheet>

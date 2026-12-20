@@ -1,0 +1,273 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<worksheet xml:id="HW9-Solution" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <title>Written Homework #9</title>
+
+    <assemblage>
+        <p>
+            You are encouraged to work on this assignment collaboratively with your peers in class. 
+            You can also ask Richard for hints if you are stuck. 
+            Yet, you should write up your own work and submit it on D2L in <alert>one single PDF file</alert>. 
+            Show all of your work for full credits, and your work should be clearly written and organized. 
+        </p>
+
+        <p>
+            The written homework #9 is due on <alert>March 9, 2027</alert>. 
+        </p>
+
+        <p>
+            You can find a printable PDF copy of the homework here: 
+        </p>
+
+        <p>
+            This homework assignment cover some important concepts in section 13.2, 13.3, and 13.4. 
+        </p>
+    </assemblage>
+
+    <exercise workspace="2.5in">
+        <p>
+            The graph of a parabola is given. 
+            Find the equation for this parabola in the <em>vertex form</em>. 
+        </p>
+
+        <image width="50%">
+            <latex-image>
+                \begin{tikzpicture}
+                    \begin{axis}[
+                        width=8cm, height=8cm,
+                        axis lines=middle,
+                        xlabel={$x$},
+                        ylabel={$y$},
+                        xmin=-6.5, xmax=6.5,
+                        ymin=-6.5, ymax=6.5,
+                        xtick={-6,-4,-2,0,2,4,6},
+                        ytick={-6,-4,-2,0,2,4,6},
+                        grid=both, % Use grid for both major and minor ticks
+                        minor xtick={-8,-7,-5,-3,-1,1,3,5,7,8},
+                        minor ytick={-8,-7,-5,-3,-1,1,3,5,7,8},
+                    ]
+                    % Plotting the curves
+                    \addplot[domain=-3.4:1.4, samples=100, ultra thick, blue, &lt;-&gt;] {-2*(x + 1)^2 + 5};
+
+                    \end{axis}
+                \end{tikzpicture}
+            </latex-image>
+        </image>
+
+        <solution>
+            <p>
+                Recall the vertex form of a quadratic function is 
+                <md>
+                    y = a(x - h)^2 + 5
+                </md>
+                where <m>(h,k)</m> is the vertex of the parabola. 
+                Observe that the vertex of the parabola is <m>(-1, 5)</m>. 
+                Hence, we obtain the equation as follows:
+                <md>
+                    y = 0.5(x + 1)^2 + 5
+                </md>
+                Also, the <m>y</m>-intercept is <m>(0,3)</m>. 
+                Plugging in <m>(0,3)</m> into the equation, we obtain
+                <md>
+                    <mrow>3 \amp= 0.5(0 + 1)^2 + 5 </mrow>
+                    <mrow>3 \amp= a + 5 </mrow>
+                    <mrow>-2 \amp= a </mrow>
+                </md>
+                Hence, the equation of the parabola, in vertex form, is
+                <md>
+                    y = -2(x + 1)^2 + 5
+                </md>
+            </p>
+        </solution>
+    </exercise>
+
+    <exercise workspace="2.5in">
+        <p>
+            Graph the quadratic function
+            <md>
+                f(x) = 0.5x^{2} - x - 1.5
+            </md>
+            Make sure to mark the vertex, <m>x</m>-intercepts (if any), and the <m>y</m>-intercept on your graph.
+        </p>
+
+        <image width="50%">
+            <latex-image>
+                \begin{tikzpicture}
+                    \begin{axis}[
+                        width=8cm, height=8cm,
+                        axis lines=middle,
+                        xlabel={$x$},
+                        ylabel={$y$},
+                        xmin=-6.5, xmax=6.5,
+                        ymin=-6.5, ymax=6.5,
+                        xtick={-6,-4,-2,0,2,4,6},
+                        ytick={-6,-4,-2,0,2,4,6},
+                        grid=both, % Use grid for both major and minor ticks
+                        minor xtick={-8,-7,-5,-3,-1,1,3,5,7,8},
+                        minor ytick={-8,-7,-5,-3,-1,1,3,5,7,8},
+                    ]
+
+                    \end{axis}
+                \end{tikzpicture}
+            </latex-image>
+        </image>
+
+        <solution>
+            <p>
+                <term>Vertex: </term> Using the vertex formula, we obtain: 
+                <md>
+                    -\frac{b}{2a} = -\frac{1}{2(0.5)} = 1
+                </md>
+                and
+                <md>
+                    f\lp -\frac{b}{2a} \rp = f(1) = 0.5(1)^2 - 1 - 1.5 = -2
+                </md>
+                Hence, the vertex is <m>(1, -2)</m>. 
+            </p>
+
+            <p>
+                <term><m>y</m>-intercept:</term> Setting <m>x = 0</m>, we obtain:
+                <md>
+                    f(0) = 0.5(0)^2 - 0 - 1.5 = -1.5
+                </md>
+                Hence, the <m>y</m>-intercept is <m>(0, -1.5)</m>.  
+            </p>
+
+            <p>
+                <term><m>x</m>-intercepts:</term> Se
+                <md>
+                    <mrow>0.5x^2 - x - 1.5 \amp= 0 </mrow>
+                    <mrow>x^2 - 2x - 3 \amp= 0 </mrow>
+                    <mrow>(x - 3)(x + 1) \amp= 0 </mrow>
+                    <mrow>x = 3 \quad \amp\text{or} \quad x = -1 </mrow>
+                </md>
+                Hence, the <m>x</m>-intercepts are <m>(3, 0)</m> and <m>(-1, 0)</m>. 
+            </p>
+
+            <p>
+                Putting all of them together, we can graph the quadratic function as follows:
+                <image width="50%">
+                    <latex-image>
+                        \begin{tikzpicture}
+                            \begin{axis}[
+                                width=8cm, height=8cm,
+                                axis lines=middle,
+                                xlabel={$x$},
+                                ylabel={$y$},
+                                xmin=-6.5, xmax=6.5,
+                                ymin=-6.5, ymax=6.5,
+                                xtick={-6,-4,-2,0,2,4,6},
+                                ytick={-6,-4,-2,0,2,4,6},
+                                grid=both, % Use grid for both major and minor ticks
+                                minor xtick={-8,-7,-5,-3,-1,1,3,5,7,8},
+                                minor ytick={-8,-7,-5,-3,-1,1,3,5,7,8},
+                            ]
+                            % Plotting the curves
+                            \addplot[domain=-2:4, samples=100, ultra thick, blue, &lt;-&gt;] {0.5*x^2 - x - 1.5};
+
+                            \end{axis}
+                        \end{tikzpicture}
+                    </latex-image>
+                </image>
+            </p>
+        </solution>
+    </exercise>
+
+    <pagebreak/>
+    
+    <exercise workspace="3.5in">
+        <p>
+            Solve the quadratic equation <m>9x^{2} - 6x - 4 = 0</m> by <em>completing the square</em>.
+        </p>
+
+        <solution>
+            <p>
+                <md>
+                    <mrow>9x^2 - 6x \amp= 4 </mrow>
+                    <mrow>x^2 - \frac{2}{3}x \amp= \frac{4}{9} </mrow>
+                    <mrow>x^2 - \frac{2}{3}x \,\, {\color{blue} + \lp \frac{1}{3} \rp^2} \amp= \frac{4}{9} \,\, {\color{blue} + \lp \frac{1}{3} \rp^2} </mrow>
+                    <mrow>x^2 - \frac{2}{3}x + \frac{1}{9} \amp= \frac{4}{9} + \frac{1}{9} </mrow>
+                    <mrow>\lp x - \frac{1}{3} \rp^2 \amp= \frac{5}{9} </mrow>
+                    <mrow>x - \frac{1}{3} \amp= \pm \frac{\sqrt{5}}{3} </mrow>
+                    <mrow>x \amp= \frac{1}{3} \pm \frac{\sqrt{5}}{3} </mrow>
+                    <mrow>x \amp= \frac{1 \pm \sqrt{5}}{3} </mrow>
+                </md>
+            </p>
+        </solution>
+    </exercise>
+
+    <exercise workspace="3.5in">
+        <p>
+            If a ball is thrown straight up with a speed of 48 ft/sec, its height at time <m>t</m> (in seconds) is given by
+            <md>
+                h(t) = -16t^{2} + 48t + 4
+            </md>
+            Find the maximum height the ball reaches.
+        </p>
+
+        <solution>
+            <p>
+                The extreme value of a quadratic function occurs at the <term>vertex</term>. 
+            </p>
+
+            <p>
+                Using the vertex formula, we obtain:
+                <md>
+                    -\frac{b}{2a} = -\frac{48}{2(-16)} = \frac{48}{32} = 1.5
+                </md>
+                and
+                <md>
+                    h\lp -\frac{b}{2a} \rp = h(1.5) = -16(1.5)^2 + 48(1.5) + 4 = 40
+                </md>
+                Hence, the maximum height the ball reaches is <m>40</m> feet, which occurs at <m>t = 1.5</m> seconds. 
+            </p>
+        </solution>
+    </exercise>
+
+    <pagebreak/>
+    
+    <exercise workspace="3.5in">
+        <p>
+            Solve the equation <m>2|1 - 3x| - 28 = 0</m>. 
+        </p>
+
+        <solution>
+            <p>
+                <md>
+                    <mrow>2|1 - 3x| \amp= 28</mrow>
+                    <mrow>|1 - 3x| \amp= 14</mrow>
+                    <mrow>1 - 3x \amp= \pm 14</mrow>
+                </md>
+                <md alignment="alignat" alignat-columns="3">
+                    <mrow>1 - 3x \amp= 14 \amp\qquad \text{or}\qquad \amp\amp 1 - 3x \amp= -14</mrow>
+                    <mrow>-3x \amp= 13 \amp\amp\amp -3x \amp= -15</mrow>
+                    <mrow>x \amp= -\frac{13}{3} \amp\amp\amp x \amp= 5</mrow>
+                </md>
+                Hence, the solution set is <m>\left\{-\dfrac{13}{3}, 5\right\}</m>.
+            </p>
+        </solution>
+    </exercise>
+
+    <exercise workspace="3.5in">
+        <p>
+            Solve the equation <m>|8x - 5| = |7x + 8|</m>.
+        </p>
+
+        <solution>
+            <p>
+                <md>
+                    <mrow>|8x - 5| \amp= |7x + 8|</mrow>
+                    <mrow>8x - 5 \amp= \pm (7x + 8)</mrow>
+                </md>
+                <md alignment="alignat" alignat-columns="3">
+                    <mrow>8x - 5 \amp= +(7x + 8) \amp\qquad \text{or}\qquad \amp\amp 8x - 5 \amp= -(7x + 8)</mrow>
+                    <mrow>8x - 5 \amp= 7x + 8 \amp\amp\amp 8x - 5 \amp= -7x - 8</mrow>
+                    <mrow>x \amp= 13 \amp\amp\amp 15x \amp= -3</mrow>
+                    <mrow>\amp\amp\amp\amp x \amp= -\frac{1}{5}</mrow>
+                </md>
+                Hence, the solution set is <m>\left\{-\dfrac{1}{5}, 13\right\}</m>.
+            </p>
+        </solution>
+    </exercise>
+
+</worksheet>

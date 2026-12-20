@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<worksheet xml:id="HW1-Solution" xmlns:xi="http://www.w3.org/2001/XInclude">
+  <title>Written Homework #1</title>
+
+  <assemblage>
+      <p>
+          You are encouraged to work on this assignment collaboratively with your peers in class. 
+          You can also ask Richard for hints if you are stuck. 
+          Yet, you should write up your own work and submit it on D2L in <alert>one single PDF file</alert>. 
+          Show all of your work for full credits, and your work should be clearly written and organized. 
+      </p>
+
+      <p>
+          The written homework #1 is due on <alert>January 12, 2027</alert>. 
+      </p>
+
+      <p>
+          You can find a printable PDF copy of the homework here: 
+      </p>
+
+      <p>
+          This homework assignment cover some important concepts in section 10.1, 10.2, and 10.3. 
+      </p>
+  </assemblage>
+    
+  <exercise workspace="2.5in">
+    <p>
+      Factor out the greatest common factor from the expression <m>10x^2y + 15xy^2 - 5xy</m>.
+    </p>
+
+    <solution>
+        <p>
+            The greatest common factor of the expression is <m>5xy</m>. 
+            Factoring out <m>5xy</m> from the expression, we obtain
+            <md>
+                10x^2y + 15xy^2 - 5xy = 5xy \lp 2x + 3y - 1 \rp
+            </md>
+        </p>
+    </solution>
+  </exercise>
+
+  <exercise workspace="2.5in">
+    <p>
+      Factor out <m>-8a^2b</m> from the expression <m>-32a^4b^2 + 24a^3b + 16a^2b</m>.
+    </p>
+
+    <solution>
+        <p>
+            Factoring out <m>-8a^2b</m> from the expression, we obtain
+            <md>
+                -32a^4b^2 + 24a^3b + 16a^2b = -8a^2b \lp 4a^2b - 3a - 2 \rp
+            </md>
+        </p>
+    </solution>
+  </exercise>
+
+  <pagebreak/>
+
+  <exercise workspace="3.5in">
+    <p>
+      Factor the expression <m>7y^3 - 21y^2 - 5y + 15</m>.
+    </p>
+
+    <solution>
+        <p>
+            <md>
+                <mrow> \amp\quad\,\, 7y^3 - 21y^2 - 5y + 15 </mrow>
+                <mrow> \amp= {\color{red} \big(} 7y^3 - 21y^2 {\color{red} \big)} + {\color{red} \big(} - 5y + 15 {\color{red} \big)} </mrow>
+                <mrow> \amp= 7y^2(y - 3) - 5(y - 3) </mrow>
+                <mrow> \amp= (7y^2 - 5)(y - 3) </mrow>
+            </md>
+            
+        </p>
+    </solution>
+  </exercise>
+
+  <exercise workspace="3.5in">
+    <p>
+      Factor the expression <m>(x + 3) + 6(x + 3)^2</m>
+    </p>
+
+    <solution>
+        <p>
+            <md>
+                <mrow> \amp\quad\,\, (x + 3) + 6(x + 3)^2 </mrow>
+                <mrow> \amp= (x + 3) + 6(x + 3)(x + 3) </mrow>
+                <mrow> \amp= (x + 3)\big(1 + 6(x + 3)\big) </mrow>
+                <mrow> \amp= (x + 3)(1 + 6x + 18) </mrow>
+                <mrow> \amp= (x + 3)(6x + 19) </mrow>
+            </md>
+        </p>
+    </solution>
+  </exercise>
+
+  <pagebreak/>
+
+  <exercise workspace="3.5in">
+    <p>
+      Factor the trinomial <m>x^2 - 3x - 28</m>. 
+      Show enough work to convince Richard that you have understood the concept. 
+    </p>
+
+    <solution>
+        <p>
+            The pair of numbers that multiply to <m>-28</m> and add to <m>-3</m> are <m>-7</m> and <m>4</m>. 
+            Hence, we can factor the trinomial as follows:
+            <md>
+                x^2 - 3x - 28 = (x - 7)(x + 4)
+            </md>
+        </p>
+    </solution>
+  </exercise>
+
+  <exercise workspace="3.5in">
+    <p>
+      Factor the trinomial <m>p^2 - 16p + 64</m>. 
+      Show enough work to convince Richard that you have understood the concept. 
+    </p>
+
+    <solution>
+        <p>
+            The pair of numbers that multiply to <m>64</m> and add to <m>-16</m> are <m>-8</m> and <m>-8</m>. 
+            Hence, we can factor the trinomial as follows:
+            <md>
+                p^2 - 16p + 64 = (p - 8)(p - 8) = (p - 8)^2
+            </md>
+        </p>
+    </solution>
+  </exercise>
+
+</worksheet>
